@@ -1,7 +1,5 @@
 # CodeAlpha_LanguageTranslationTool
 
-# Language Translation Tool
-
 A Python-based application developed as part of the CodeAlpha Artificial Intelligence Internship. It allows users to translate text between multiple languages.
 
 ## Features
